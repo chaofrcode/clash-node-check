@@ -1,0 +1,9 @@
+proxies:
+  - name: Example-HTTPS
+    type: vless
+    server: example.com
+    port: 443
+  - name: Dead-Node
+    type: trojan
+    server: 127.0.0.1
+    port: 9

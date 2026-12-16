@@ -1,6 +1,6 @@
 # clash-node-check ⚡
 
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) [![CI](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml/badge.svg)](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml)
 
 > 一条命令测完 Clash 配置里所有节点的延迟，哪些还活着、哪些死了，一眼看清。
 >
@@ -39,6 +39,10 @@ throughput. That's the right signal for "is this node alive and how
 far away is it", without needing a running Clash core.
 
 Python 3.9+ standard library only.
+
+## Examples
+
+Runnable examples with real output live in [`examples/`](examples/).
 
 ## License
 

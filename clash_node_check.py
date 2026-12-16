@@ -85,11 +85,15 @@ def tcp_latency(node: dict, timeout: float) -> dict:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser = argparse.ArgumentParser(
+        description=__doc__.splitlines()[0],
+        epilog="Example: python3 clash_node_check.py config.yaml --timeout 3 --json")
     parser.add_argument("config", help="Clash/Mihomo YAML config path")
-    parser.add_argument("--timeout", type=float, default=5)
-    parser.add_argument("--workers", type=int, default=20)
-    parser.add_argument("--json", action="store_true")
+    parser.add_argument("--timeout", type=float, default=5,
+                        help="per-node TCP timeout in seconds (default: 5)")
+    parser.add_argument("--workers", type=int, default=20,
+                        help="parallel checks (default: 20)")
+    parser.add_argument("--json", action="store_true", help="output JSON")
     args = parser.parse_args()
 
     text = Path(args.config).read_text(encoding="utf-8", errors="replace")
