@@ -1,5 +1,19 @@
 # clash-node-check ⚡
 
+[![CI](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml/badge.svg)](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+> 一条命令测完 Clash 配置里所有节点的延迟，哪些还活着、哪些死了，一眼看清。
+>
+> Latency-test every node in your Clash / Mihomo config in one command; dead nodes are flagged.
+
+**快速开始 / Quick start**（Python 3.9+，零依赖 / zero dependencies）：
+
+```bash
+git clone https://github.com/chaofrcode/clash-node-check.git && cd clash-node-check && python3 clash_node_check.py config.yaml
+```
+
+---
+
 Latency-test every node in a Clash / Mihomo config in one command.
 Sorted table, dead nodes flagged, zero dependencies (no PyYAML —
 a small built-in parser handles block and inline proxy styles).
