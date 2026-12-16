@@ -1,6 +1,6 @@
 # clash-node-check ⚡
 
-[![CI](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml/badge.svg)](https://github.com/chaofrcode/clash-node-check/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 > 一条命令测完 Clash 配置里所有节点的延迟，哪些还活着、哪些死了，一眼看清。
 >
