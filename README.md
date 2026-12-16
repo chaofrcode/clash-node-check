@@ -40,10 +40,6 @@ far away is it", without needing a running Clash core.
 
 Python 3.9+ standard library only.
 
-## Examples
-
-Runnable examples with real output live in [`examples/`](examples/).
-
 ## License
 
 MIT
