@@ -9,7 +9,8 @@
 **快速开始 / Quick start**（Python 3.9+，零依赖 / zero dependencies）：
 
 ```bash
-git clone https://github.com/chaofrcode/clash-node-check.git && cd clash-node-check && python3 clash_node_check.py config.yaml
+git clone https://github.com/chaofrcode/clash-node-check.git && cd clash-node-check && python3 clash_node_check.py --demo  # fake data first, no config needed
+python3 clash_node_check.py config.yaml  # then your real config
 ```
 
 ---
