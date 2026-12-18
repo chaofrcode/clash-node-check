@@ -40,6 +40,24 @@ far away is it", without needing a running Clash core.
 
 Python 3.9+ standard library only.
 
+## Examples
+
+Runnable examples with real output live in [`examples/`](examples/).
+
+## 与替代方案对比 / How it compares
+
+| | clash-node-check | Clash 面板测速 | ping |
+|---|---|---|---|
+| 前提 | 不用开 Clash 核心 | 核心运行中 | 无 |
+| 对象 | 配置里全部节点批量 | 手动点 | 单个主机 |
+| 输出 | 排序表+JSON+退出码 | 界面数字 | 原始延迟 |
+| 测什么 | TCP 连接耗时（节点活没活） | 经代理延迟 | ICMP |
+
+要真实经代理速度用面板；要批量筛死节点、接 cron 监控，用这个。
+
+## 相关工具 / Related
+[estate-doctor](https://github.com/chaofrcode/estate-doctor) · [ip-purity](https://github.com/chaofrcode/ip-purity) · [vless-link](https://github.com/chaofrcode/vless-link) · YouTube [Pipa工具实测](https://www.youtube.com/@PipaTools)
+
 ## License
 
 MIT
